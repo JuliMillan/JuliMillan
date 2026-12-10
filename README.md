@@ -11,6 +11,6 @@ My name is Julieta, I am **Zoologist** and **Data Scientist** from Argentina.
 ### I'm interested in
 
 - 🌎 Open knowledge
+- 🔬 Technology applied to natural sciences
 - 🧠 Knowledge Graphs and Ontologies
 - 📚 Education and Communities of practice
-- 👷🏻‍♀️ Machine Learning Engineering
